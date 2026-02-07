@@ -1,0 +1,7 @@
+package JAVA.Exceptions;
+
+public class InvalidMarks extends RuntimeException{
+    public InvalidMarks(String message){
+        super(message);
+    }
+}

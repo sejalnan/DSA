@@ -1,4 +1,4 @@
-package Recursion;
+package CONCEPTS.Arrays.RecursionQuestions;
 
 public class BinarySearch {
    public static void main() {
