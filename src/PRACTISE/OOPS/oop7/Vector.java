@@ -1,4 +1,4 @@
-package OOPS.oop7;
+package PRACTISE.OOPS.oop7;
 
 import java.util.*;
 

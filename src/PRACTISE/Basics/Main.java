@@ -1,3 +1,5 @@
+package PRACTISE.Basics;
+
 import java.util.Scanner;
 
 public class Main {

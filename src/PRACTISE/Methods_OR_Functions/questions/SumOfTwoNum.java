@@ -1,4 +1,4 @@
-package Methods_In_Java;
+package PRACTISE.Methods_OR_Functions.questions;
 
 import java.util.Scanner;
 

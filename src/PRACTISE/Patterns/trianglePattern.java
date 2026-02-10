@@ -1,4 +1,4 @@
-package Patterns;
+package PRACTISE.Patterns;
 
 public class trianglePattern {
     public static void main() {

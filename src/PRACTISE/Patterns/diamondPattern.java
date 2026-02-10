@@ -1,4 +1,4 @@
-package Patterns;
+package PRACTISE.Patterns;
 
 public class diamondPattern {
     public static void main(String[] args) {

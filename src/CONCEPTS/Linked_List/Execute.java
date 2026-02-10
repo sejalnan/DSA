@@ -1,7 +1,7 @@
-import JAVA.Linked_List.Custom_LL;
+
 
 void main(String[] args) {
-    Custom_LL list = new Custom_LL();
+    JAVA.Linked_List.Custom_LL list = new JAVA.Linked_List.Custom_LL();
     list.insertFirst(4);
     list.insertFirst(9);
     list.insertFirst(6);

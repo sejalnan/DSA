@@ -1,4 +1,4 @@
-package Methods_In_Java;
+package PRACTISE.Methods_In_Java;
 
 public class Shadowing {
     static void main() {

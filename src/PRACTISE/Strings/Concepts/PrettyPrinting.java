@@ -1,4 +1,4 @@
-package CONCEPTS.Strings;
+package PRACTISE.Strings.Concepts;
 
 //Placeholder->%s,%b,%f,%d,etc...
 

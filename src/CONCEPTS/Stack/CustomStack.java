@@ -1,4 +1,4 @@
-package JAVA.Stack;
+package CONCEPTS.Stack;
 
 import java.util.ArrayList;
 import java.util.List;

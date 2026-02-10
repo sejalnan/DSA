@@ -1,4 +1,4 @@
-package OOPS.oop2.Package.p1;
+package PRACTISE.OOPS.oop2.Package.p1;
 
 public class Greeting{
     static void main(String[] args) {

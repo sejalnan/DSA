@@ -1,4 +1,4 @@
-package CONCEPTS.Strings;
+package PRACTISE.Strings.Concepts;
 
 public class StringComparison
 {

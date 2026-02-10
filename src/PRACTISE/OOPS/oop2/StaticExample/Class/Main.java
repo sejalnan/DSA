@@ -1,4 +1,4 @@
-package OOPS.oop2.StaticExample.Class;
+package PRACTISE.OOPS.oop2.StaticExample.Class;
 
 public class Main {
      public static void main(String[] args) {

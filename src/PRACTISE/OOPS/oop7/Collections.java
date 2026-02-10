@@ -1,8 +1,9 @@
-package OOPS.oop7;
+package PRACTISE.OOPS.oop7;
 import java.util.*;
 
 public class Collections {
     static void main(String[] args) {
+
         //Collection is Interface which is implemented by List,Set,Queue.
 
 
@@ -21,6 +22,7 @@ public class Collections {
         list2.add(3);
         list2.add(2);
         list2.add(7);
+
         System.out.println("LinkedList: "+list2);
 
 
